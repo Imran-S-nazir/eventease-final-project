@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Dashboard | EventEase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">EventEase</div>
+
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#booking">Book Event</a>
+      <a href="#myBookings">My Bookings</a>
+      <button onclick="logoutUser()" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <section class="dashboard-hero" id="dashboard">
+    <div>
+      <span class="badge">User Dashboard</span>
+      <h1 id="welcomeUser">Welcome to EventEase</h1>
+      <p>
+        Book your event, track your submitted bookings and get instant help from the AI chatbot.
+      </p>
+    </div>
+
+    <div class="dashboard-stats">
+      <div>
+        <h3 id="totalBookings">0</h3>
+        <p>Total Bookings</p>
+      </div>
+
+      <div>
+        <h3>Pending</h3>
+        <p>Booking Status</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section booking" id="booking">
+    <h2>Book Your Event</h2>
+
+    <form id="bookingForm">
+      <div class="form-row">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" id="bookingName" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" id="bookingEmail" placeholder="Enter your email" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Event Type</label>
+          <select id="eventType" required>
+            <option value="">Select event type</option>
+            <option>Wedding Event</option>
+            <option>College Fest</option>
+            <option>Corporate Event</option>
+            <option>Birthday Party</option>
+            <option>Workshop</option>
+            <option>Music Concert</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Event Date</label>
+          <input type="date" id="eventDate" required />
+        </div>
+      </div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label>Venue Location</label>
+          <input type="text" id="location" placeholder="Enter city/location" required />
+        </div>
+
+        <div class="form-group">
+          <label>Number of Guests</label>
+          <input type="number" id="guests" placeholder="Example: 150" required />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label>Estimated Budget</label>
+        <input type="number" id="budget" placeholder="Enter your budget in ₹" required />
+      </div>
+
+      <div class="form-group">
+        <label>Additional Requirements</label>
+        <textarea id="eventMessage" placeholder="Write decoration, food, music or other requirements"></textarea>
+      </div>
+
+      <button type="submit" class="submit-btn">Submit Booking</button>
+    </form>
+
+    <p id="bookingMessage" class="success-message"></p>
+  </section>
+
+  <section class="section my-bookings" id="myBookings">
+    <h2>My Bookings</h2>
+    <div id="bookingList" class="booking-list"></div>
+  </section>
+
+  <footer>
+    <p>© 2026 EventEase | Dashboard</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+  <script src="chatbot.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Login | EventEase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="auth-body">
+
+  <div class="auth-container">
+    <h1>Welcome Back</h1>
+    <p class="auth-subtitle">Login to access your dashboard</p>
+
+    <div class="admin-login-box">
+      <strong>Admin Login:</strong>
+      <p>Email: admin@eventease.com</p>
+      <p>Password: admin123</p>
+    </div>
+
+    <form id="loginForm" class="auth-form">
+      <label>Email Address</label>
+      <input type="email" id="loginEmail" placeholder="Enter your email" required />
+
+      <label>Password</label>
+      <input type="password" id="loginPassword" placeholder="Enter your password" required />
+
+      <button type="submit">Login</button>
+    </form>
+
+    <p id="loginMessage" class="message"></p>
+
+    <p class="switch-link">
+      Don't have an account?
+      <a href="register.html">Register here</a>
+    </p>
+
+    <p class="switch-link">
+      <a href="index.html">Back to Home</a>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+
+  <script src="chatbot.js"></script>
+
+</body>
+</html>

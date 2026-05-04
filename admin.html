@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Admin Dashboard | EventEase</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <header class="navbar">
+    <div class="logo">EventEase Admin</div>
+
+    <nav>
+      <a href="#adminDashboard">Dashboard</a>
+      <a href="#allBookings">All Bookings</a>
+      <button onclick="logoutAdmin()" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <section class="dashboard-hero" id="adminDashboard">
+    <div>
+      <span class="badge">Admin Panel</span>
+      <h1>Welcome, Admin</h1>
+      <p>
+        Manage event bookings, update booking status, and track project activity.
+      </p>
+    </div>
+
+    <div class="dashboard-stats admin-stats">
+      <div>
+        <h3 id="adminTotalBookings">0</h3>
+        <p>Total Bookings</p>
+      </div>
+
+      <div>
+        <h3 id="adminPendingBookings">0</h3>
+        <p>Pending</p>
+      </div>
+
+      <div>
+        <h3 id="adminConfirmedBookings">0</h3>
+        <p>Confirmed</p>
+      </div>
+
+      <div>
+        <h3 id="adminCancelledBookings">0</h3>
+        <p>Cancelled</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section my-bookings" id="allBookings">
+    <h2>All User Bookings</h2>
+    <p class="admin-note">
+      Admin can update booking status as Pending, Confirmed, or Cancelled.
+    </p>
+
+    <div id="adminBookingList" class="booking-list"></div>
+  </section>
+
+  <footer>
+    <p>© 2026 EventEase | Admin Dashboard</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="chatbot.js"></script>
+</body>
+</html>
